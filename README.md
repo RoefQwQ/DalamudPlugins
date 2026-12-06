@@ -1,31 +1,27 @@
 # DalamudPlugins
 
-个人维护的 Dalamud 插件仓库
+个人维护的 FFXIV Dalamud 自定义插件聚合仓库。
 
 ## 仓库地址
 
-```
+```text
 https://raw.githubusercontent.com/RoefQwQ/DalamudPlugins/main/pluginmaster.json
 ```
 
-## 包含插件
+## 当前状态
 
-### InventoryTools (中文版)
+目前清单为空（待机中），后续有自研或维护中的插件发布时会统一挂载到此入口。
 
-FF14 库存管理插件的中文汉化版本，功能包括：
-- 背包管理
-- 物品筛选
-- 制作列表
-- 市场板价格追踪
-- 装备推荐
+> [!NOTE]
+> 原先挂载的 **InventoryTools (中文版)** 已停止维护并从本仓库下线，请前往上游原版 [Critical-Impact/InventoryTools](https://github.com/Critical-Impact/InventoryTools)。已安装的旧版本不会再收到更新，可在插件安装器中卸载或移除旧订阅。
 
 ## 使用方法
 
-1. 在 Dalamud 设置中添加上方仓库地址
-2. 在插件安装器中搜索 "InventoryTools"
-3. 安装并享受中文界面
+1. 在游戏内输入 `/xlsettings`，打开 **实验性（Experimental）** 标签页。
+2. 在 **自定义插件库（Custom Plugin Repositories）** 中添加上方仓库地址并保存。
+3. 打开 `/xlplugins` 即可浏览或更新本仓库当前上架的插件。
 
-## 源码
+## 分发说明
 
-- 汉化版源码: https://github.com/RoefQwQ/InventoryTools
-- 原版插件: https://github.com/Critical-Impact/InventoryTools
+- 本仓库仅负责托管 `pluginmaster.json`（及必要时的发布包附件），可通过 `.github/workflows/sync.yml` 的 `repository_dispatch` 按 `InternalName` 自动新增、更新或下线插件条目。
+- 未来上架的插件可能包含公开源码或仅发布二进制的私有源码插件，具体源码与隐私说明会在对应插件条目中标明。
